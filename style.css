@@ -1,0 +1,45 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.1s ease;
+    background-color: #f4f4f4; 
+}
+
+body.electric { background-color: #f8e329; } 
+body.fire     { background-color: #ff6537; } 
+body.water    { background-color: #48a5f1; } 
+
+#contenedor {
+    text-align: center;
+    background-color: rgba(300, 300, 300, 0.9); 
+    padding: 9rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0, 0.2);
+    width: 300px;
+}
+
+.card img {
+    width: 180px;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.2));
+}
+
+h2 {
+    text-transform: capitalize;
+    color: #333;
+    margin-top: 10px;
+}
+
+.debilidad {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    border: 1px solid #ffcdd2;
+}
